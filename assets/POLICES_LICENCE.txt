@@ -1,0 +1,21 @@
+POLICES UTILISEES PAR BOOKMATCH
+===============================
+
+Fichiers :
+  - LiberationSans-Regular.ttf
+  - LiberationSans-Bold.ttf
+
+Police : Liberation Sans
+Licence : SIL Open Font License, Version 1.1 (OFL-1.1)
+Auteur  : Red Hat, Inc. (projet Liberation Fonts)
+
+Ces polices sont libres d'utilisation et de redistribution selon les
+termes de la licence SIL OFL 1.1. Elles sont incluses dans le projet
+pour que l'application affiche du texte sans dependre des polices
+installees sur la machine (fonctionne de facon identique sous Linux,
+macOS et Windows).
+
+Sous Ubuntu, ces polices sont aussi fournies par le paquet
+"fonts-liberation" (/usr/share/fonts/truetype/liberation/).
+
+Texte complet de la licence : https://openfontlicense.org/
