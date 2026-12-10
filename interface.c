@@ -610,7 +610,7 @@ static void liberer_sdl(AppUI *ui, SDL_Window *fenetre)
     SDL_Quit();
 }
 
-// boucle qui exploite nos
+// boucle qui exploite nos fonctions
 int lancer_interface(const Catalogue *catalogue)
 {
     SDL_Window *fenetre = NULL;
@@ -628,8 +628,6 @@ int lancer_interface(const Catalogue *catalogue)
 
     while (en_marche) {
         SDL_Event e;
-
-        /* Etat des evenements remis a zero pour cette frame. */
         ui.clic = 0;
         ui.molette = 0;
 
@@ -673,13 +671,13 @@ int lancer_interface(const Catalogue *catalogue)
             }
         }
 
-        /* --- Rendu de la frame --- */
+        /*Rendu de la frame */
         dessiner_frame(&ui);
         SDL_RenderPresent(ui.rendu);
-        SDL_Delay(16);           /* ~60 images par seconde */
+        SDL_Delay(16); 
     }
 
-    /* Liberation des ressources SDL. */
+    //Liberation des ressources SDL.
     SDL_StopTextInput();
     liberer_sdl(&ui, fenetre);
     return 0;
