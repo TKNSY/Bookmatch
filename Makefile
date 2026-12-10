@@ -23,6 +23,6 @@ run: $(CIBLE)
 	./$(CIBLE)
 
 clean:
-	rm -f $(OBJETS) $(CIBLE)
+	rm -f $(OBJETS)
 
 .PHONY: all run clean
